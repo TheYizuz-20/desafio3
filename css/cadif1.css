@@ -12,6 +12,12 @@ nav ul{
 	right: 0;
 
 }
+h2{
+	color: #e95c26;
+}
+p{
+	color: white;
+}
 nav{
 	height: 100px;
 }
